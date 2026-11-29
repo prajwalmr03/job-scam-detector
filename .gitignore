@@ -180,3 +180,4 @@ cython_debug/
 .cursorignore
 .cursorindexingignore
 data/raw/
+models/distilbert_model/
